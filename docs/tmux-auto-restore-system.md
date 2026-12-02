@@ -83,7 +83,7 @@ $ tmc [path]
 
 # 手動起動
 $ tmc                      # 現在のディレクトリ
-$ tmc ~/Projects/app       # 指定ディレクトリ
+$ tmc $PROJECTS_DIR/app       # 指定ディレクトリ
 $ tmc .                    # 明示的に現在ディレクトリ
 ```
 

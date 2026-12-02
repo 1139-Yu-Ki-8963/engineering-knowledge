@@ -33,7 +33,7 @@ checklist:
   - 期待：Gitバージョン情報が表示される
 - [ ] [PRE-003] ターゲットディレクトリアクセス確認
   - 確認内容：書き込み権限があるか
-  - デフォルトパス：`~/Projects/`
+  - デフォルトパス：`$PROJECTS_DIR/`
   - カスタムパス：引数で指定されたディレクトリ
   - 作成権限：親ディレクトリが存在し書き込み可能
 
@@ -45,7 +45,7 @@ checklist:
   - [ ] .git拡張子の正規化（あれば除去）
 - [ ] [EXE-002] ディレクトリ準備
   - [ ] ターゲットディレクトリ決定
-    - デフォルト：`~/Projects/repo-clone`
+    - デフォルト：`$PROJECTS_DIR/repo-clone`
     - カスタムディレクトリ指定時：指定されたパス
     - 完全パス指定時：そのまま使用
   - [ ] 親ディレクトリ存在確認・作成
@@ -125,7 +125,7 @@ checklist:
 ### パターン1: デフォルト使用
 ```bash
 /setup-repo https://github.com/owner/repo
-# → ~/Projects/repo-clone にクローン
+# → $PROJECTS_DIR/repo-clone にクローン
 ```
 
 ### パターン2: カスタムディレクトリ

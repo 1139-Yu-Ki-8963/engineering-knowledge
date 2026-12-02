@@ -22,7 +22,7 @@
 ### 使用例
 
 ```bash
-# デフォルト保存先（~/Projects/repo-name-clone）
+# デフォルト保存先（$PROJECTS_DIR/repo-name-clone）
 /setup-repo https://github.com/openai/openai-realtime-api-beta
 
 # カスタム保存先（ディレクトリ指定）
@@ -79,7 +79,7 @@ GitHub リポジトリ自動セットアップ
 
 設定:
   ソース: https://github.com/openai/openai-realtime-api-starter
-  クローン先: ~/Projects/openai-realtime-api-starter-clone
+  クローン先: $PROJECTS_DIR/openai-realtime-api-starter-clone
   新規リポジトリ: your-username/openai-realtime-api-starter-clone
   公開設定: private
 
@@ -107,7 +107,7 @@ GitHub リポジトリ自動セットアップ
 
 📦 リポジトリ情報
    URL: https://github.com/your-username/openai-realtime-api-starter-clone
-   ローカル: ~/Projects/openai-realtime-api-starter-clone
+   ローカル: $PROJECTS_DIR/openai-realtime-api-starter-clone
 
 📋 実行済みタスク
    ✅ リポジトリクローン
@@ -119,7 +119,7 @@ GitHub リポジトリ自動セットアップ
    ✅ .env created
 
 📝 次のステップ
-   1. cd ~/Projects/openai-realtime-api-starter-clone
+   1. cd $PROJECTS_DIR/openai-realtime-api-starter-clone
    2. .envファイルを編集して必要な環境変数を設定
    3. npm run dev で開発サーバーを起動
 ```
@@ -180,7 +180,7 @@ GitHub リポジトリ自動セットアップ
 
 | 項目 | デフォルト値 | カスタマイズ方法 |
 |------|-------------|-----------------|
-| 基本ディレクトリ | `~/Projects` | `CLAUDE_PROJECT_DIR`環境変数 |
+| 基本ディレクトリ | `$PROJECTS_DIR` | `CLAUDE_PROJECT_DIR`環境変数 |
 | クローン先 | `{基本ディレクトリ}/{repo-name}-clone` | 第2引数で指定 |
 | 新規リポジトリ名 | `{repo-name}-clone` | 変更不可 |
 | 公開設定 | `private` | 変更不可 |
@@ -253,7 +253,7 @@ fatal: repository not found
 #### 4. ディレクトリ既存エラー
 
 ```
-❌ ディレクトリが既に存在します: ~/Projects/repo-name-clone
+❌ ディレクトリが既に存在します: $PROJECTS_DIR/repo-name-clone
 ```
 
 **対処法:**
@@ -307,7 +307,7 @@ git config --list | grep user
 
 1. **部分的クローンが残った場合**
    ```bash
-   rm -rf ~/Projects/repo-name-clone
+   rm -rf $PROJECTS_DIR/repo-name-clone
    ```
 
 2. **不完全なリポジトリが作成された場合**
